@@ -1,0 +1,3 @@
+{
+    "editor.inlineSuggest.experimental.suppressInlineSuggestions": "\"github.copilot.enable\": {     \"*\": true,     \"plaintext\": false,     \"markdown\": false }, \"github.copilot.editor.enableAutoCompletions\": false"
+}
