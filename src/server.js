@@ -2,6 +2,7 @@ import express from"express";
 import dotenv from"dotenv";
 import cors from "cors";
 import connectDB from "./config/db.js";
+import authRoutes from "./routes/authRoutes.js";
 
 
 dotenv.config();
@@ -12,6 +13,9 @@ const app = express();
 // Middlleware
 app.use(cors());
 app.use(express.json());
+
+//Routes
+app.use("/api/auth", authRoutes);
 
 //test route
 app.get("/", (req, res) =>{
